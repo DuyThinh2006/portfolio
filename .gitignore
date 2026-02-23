@@ -1,3 +1,7 @@
 # Keep only index.html, styles.css, script.js on the repo
 DEPLOY.md
 CODE-EXPLANATION.txt
+
+# Local assets and pictures (not on remote)
+assets/
+mypictures/
